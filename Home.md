@@ -3,13 +3,14 @@
 ## Preparation
 
 1. Create a catkin workspace somewhere
-2. clone all our repositories [here](https://github.com/RealCabot) to the `/src` folder except the archived ones
+2. clone some of our repositories [here](https://github.com/RealCabot) to the `/src` folder except the archived ones
 3. In the root of your workspace, run `rosdep install --from-paths src --ignore-src -r -y`
 4. Configure Lidar according to the Wiki [here](https://github.com/RealCabot/lidar_map/wiki/Lidar-configuration)
 5. Configure Kinect package according to README [here](https://github.com/RealCabot/kinect2_tracker)
-6. Configure GUI: `cd` into `src/awesome_gui` and then follow the README [here](https://github.com/RealCabot/awesome_gui)
-7. To eliminate build errors, get [catkin tools](https://catkin-tools.readthedocs.io/en/latest/)
-8. Just compile everything: `catkin build`
+6. Configure Arduino package according to README [here](https://github.com/RealCabot/arduino_node)
+7. Configure GUI: `cd` into `src/awesome_gui` and then follow the README [here](https://github.com/RealCabot/awesome_gui)
+8. To eliminate build errors, get [catkin tools](https://catkin-tools.readthedocs.io/en/latest/)
+9. Just compile everything: `catkin build`
 
 ## Usage
 
